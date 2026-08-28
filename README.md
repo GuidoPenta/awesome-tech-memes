@@ -57,3 +57,13 @@ please upload memes images in the proper folder (assets/images). That's all :)
 *Code Review*
 
 ![code-review.jpg](./assets/images/code-review.jpg)
+
+*DeepSeek-chan: 已思考（用时 3 秒）哈哈哈哈哈，我直接笑出声*
+
+![deepseek-thinking-3s.webp](./assets/images/deepseek-thinking-3s.webp)
+
+*DeepSeek-chan: 涨价大模型给我跪下！*
+
+![deepseek-price-kneel.webp](./assets/images/deepseek-price-kneel.webp)
+
+_Memes via [DeepSeek酱语录](https://ai-meme.cdqyfdbymn.me/) — DeepSeek whale-girl meme gallery_
